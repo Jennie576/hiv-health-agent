@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+langgraph
+langchain-community
+langchain-chroma
+langchain-text-splitters
+chromadb
+python-dotenv
+pydantic
+fastapi
+uvicorn
+pypdf
+httpx
+pytest
+numpy

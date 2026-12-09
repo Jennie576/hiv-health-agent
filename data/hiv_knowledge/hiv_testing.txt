@@ -1,0 +1,11 @@
+HIV检测用于判断人体是否存在HIV感染。
+来源：美国 CDC，https://www.cdc.gov/hiv/testing/index.html
+
+不同检测方法存在不同的检测窗口期，因此暴露后过早检测可能无法得到最终结论。
+来源：美国 CDC，https://www.cdc.gov/hiv/testing/index.html
+
+如果存在可能的高风险暴露，应根据专业医疗机构建议选择合适的检测时间和检测方式。
+来源：美国 CDC，https://www.cdc.gov/hiv/testing/index.html
+
+不能仅根据症状判断是否感染HIV，最终判断需要依赖规范的HIV检测。
+来源：美国 CDC，https://www.cdc.gov/hiv/testing/index.html

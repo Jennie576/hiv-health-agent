@@ -1,0 +1,21 @@
+# 治疗随访与化验
+
+问：确诊 HIV 后身体感觉很好，也需要尽快联系治疗门诊吗？
+答：应尽快就诊讨论抗病毒治疗。即使感觉良好，未经治疗的感染也可能继续损害免疫系统。
+来源：美国 CDC，https://www.cdc.gov/hiv/treatment/index.html
+
+问：为什么复诊时既查 CD4 又查病毒载量？
+答：CD4 计数反映一种帮助抵抗感染的免疫细胞的数量；病毒载量反映血液中 HIV 的量。医务人员结合两者评估病情和治疗效果。
+来源：美国 CDC，https://www.cdc.gov/hiv/treatment/index.html
+
+问：随访门诊除了抽血，还可以谈哪些问题？
+答：可以谈服药遇到的困难、身体不适、其他健康问题，以及是否需要心理或社会支持服务。
+来源：美国 CDC，https://www.cdc.gov/hiv/treatment/index.html
+
+问：病毒载量下降，接下来怎么理解治疗安排？
+答：载量下降可以是治疗起效的表现。应继续按处方治疗并按约复诊，由医务人员结合后续结果决定是否调整。
+来源：美国 CDC，https://www.cdc.gov/hiv/treatment/index.html
+
+问：服药后不舒服或不知道是否要随餐，问谁？
+答：联系开药医生或药师，说明药品、服用方式和不适表现。是否需要调整服用安排或治疗方案，应结合实际用药判断。
+来源：美国 CDC，https://www.cdc.gov/hiv/treatment/index.html
