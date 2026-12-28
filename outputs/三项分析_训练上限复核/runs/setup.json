@@ -1,0 +1,18 @@
+{
+  "torch": "2.8.0+cu129",
+  "device": "NVIDIA GeForce RTX 2070 SUPER",
+  "cap": 168,
+  "patience": 7,
+  "batch": 768,
+  "seeds": [
+    43,
+    149,
+    271
+  ],
+  "files": {
+    "paired_data.npz": "2ac18da8b49ed7672422be98fcd380ae2f0a22a03464430e81d81f92800a2018",
+    "run_control.py": "dcb8058f5a6edcedf206503b657bde4bb474df953c56ccabcf3ce0639803bd40",
+    "ablate.py": "831e9baddf309a8a07cd678faa79c2ffed7add0434047d186be8ce6b90365e2f",
+    "extend_fit.py": "407b17dfcb87d2f8e01a819ea4da7f2e6009d21e18c1b6ffe2bb128626bfcb46"
+  }
+}

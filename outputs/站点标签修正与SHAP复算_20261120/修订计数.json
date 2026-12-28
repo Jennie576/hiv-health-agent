@@ -1,0 +1,12 @@
+{
+  "old": 172229,
+  "new": 171587,
+  "removed": 642,
+  "missing32766": 163,
+  "whole_month_missing": 66,
+  "qc_other": 539,
+  "kept_qc9": 9391,
+  "changed_valid": 0,
+  "paired_old": 257,
+  "paired_new": 163
+}

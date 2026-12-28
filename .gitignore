@@ -1,0 +1,17 @@
+# Keep the local companion, labels, predictions and sample attributions private.
+*.zip
+*.npy
+*.npz
+!design.npz
+*.csv.gz
+*.txt
+!requirements.txt
+PRIVATE_SHA256SUMS
+__pycache__/
+*.pyc
+.venv/
+.env*
+private/
+unified/
+标签修订明细.csv
+共同站点去留.csv

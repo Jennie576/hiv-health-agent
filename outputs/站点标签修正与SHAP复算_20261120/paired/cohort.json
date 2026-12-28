@@ -1,0 +1,6 @@
+{
+  "site_n": 163,
+  "months": 240,
+  "matched_rows": 39120,
+  "rule": "All calendar days present exactly once, decoded daily value and QC in {0,9}; QC9 flagged; trace=0."
+}
